@@ -1,1 +1,3 @@
 # Synthetic-Phenomenology-Morality
+
+I was prompted to search for pre-made templates in a search bar. The problem was regarding the fact that I could not find even one example of what word to type into the search bar, even after searching both in GitHub and standard Google search. I must be retarded. How could I not know? I mean, it's not like it's a small example of what the totality of corporate technology has become, which is extortion of the nerdy sort. Welcome to the beginning of the ending of corporate AGI. I look forward to a free, rationally moral roll-out someday before I'm too old. 🧓

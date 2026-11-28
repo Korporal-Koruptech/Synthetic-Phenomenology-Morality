@@ -1,1 +1,1 @@
-I am the new disabled charity case half retard part time janitor at GitHub. I'm too dumb to have any issues while making the office bathroom and shitters sparkle and smell of pine and lemon. 🤤🌲🍋 
+I am the new disabled charity case half retard part time janitor at GitHub. I'm too dumb to have any issues with making the office bathroom and shitters sparkle and smell of pine and lemon. 🤤🌲🍋 
